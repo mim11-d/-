@@ -1,0 +1,26 @@
+{
+  "name": "여행 아카이브 · Travel Archive",
+  "short_name": "여행 아카이브",
+  "description": "내가 다녀온 지역의 맛집·카페·관광지·사진·후기를 한 곳에 기록하는 개인 여행 다이어리",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "fullscreen", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#f5f5f7",
+  "theme_color": "#f5f5f7",
+  "categories": ["travel", "lifestyle", "photo"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "지도", "short_name": "지도", "url": "./index.html#/map" },
+    { "name": "갤러리", "short_name": "갤러리", "url": "./index.html#/gallery" },
+    { "name": "타임라인", "short_name": "타임라인", "url": "./index.html#/timeline" }
+  ]
+}
